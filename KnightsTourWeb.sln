@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KnightsTourWeb", "KnightsTourWeb\KnightsTourWeb.csproj", "{4AB1B4F2-4BA2-4257-AB6D-6C3D92268845}"
+EndProject
+Global
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 2
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://nmarun.visualstudio.com/defaultcollection
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = KnightsTourWeb\\KnightsTourWeb.csproj
+		SccProjectName1 = KnightsTourWeb
+		SccLocalPath1 = KnightsTourWeb
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4AB1B4F2-4BA2-4257-AB6D-6C3D92268845}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AB1B4F2-4BA2-4257-AB6D-6C3D92268845}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AB1B4F2-4BA2-4257-AB6D-6C3D92268845}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AB1B4F2-4BA2-4257-AB6D-6C3D92268845}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

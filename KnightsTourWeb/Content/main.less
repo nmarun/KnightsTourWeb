@@ -1,0 +1,221 @@
+/* ==========================================================================
+   Author's custom styles
+   ========================================================================== */
+
+.page-background { background-color: #838383; }
+
+#wrapper {
+    margin-right: auto;
+    margin-left: auto;
+    width: 96%; /* Holding outermost DIV */
+    max-width: 960px;
+}
+
+header {
+    margin-right: auto; /* 10 ÷ 960 */
+    margin-left: auto; /* 10 ÷ 960 */
+    width: 97.9166667%; /* 940 ÷ 960 */
+}
+
+#logo {
+    padding-top: -20px;
+    padding-bottom: 10px;
+    width: 25%;
+    min-width: 80px;
+}
+
+/*menu rules*/
+
+nav {
+    clear: both;
+    display: table;
+    margin-bottom: 2px;
+    width: 100%;
+}
+
+nav ul { display: table-row; }
+
+nav ul li {
+    display: table-cell;
+    padding-right: 3px;
+    float: left;
+}
+
+nav ul li:last-child { float: right; }
+
+.link {
+    /*you can add a background-image as well*/
+    background-color: white;
+    border-radius: 8px;
+    height: 3.125%;
+    line-height: 3.125%;
+    color: black;
+    padding: 5px 5px 0 5px;
+    text-decoration: none;
+    -webkit-transition: background-color, border-radius 1s;
+    -moz-transition: background-color, border-radius 1s;
+    -o-transition: background-color, border-radius 1s;
+    -ms-transition: background-color, border-radius 1s;
+    transition: background-color, border-radius 1s;
+}
+
+.link:hover {
+    background-color: #d2d2d2;
+    border-radius: 0;
+}
+/*end menu rules*/
+
+/*title rules*/
+
+#title {
+    text-align: center;
+    border-radius: 8px;
+    font-size: 125%;
+    width: 100%;
+    color: #000;
+    background-color: #ddd;
+    margin-bottom: 2px;
+}
+/*end title rules*/
+
+.hide { display: none; }
+
+/*levels display rules*/
+
+.css-table {
+    display: table;
+    width: 100%;
+}
+
+.css-table .col {
+    display: table-cell;
+    width: 50%;
+    text-align: center;
+    vertical-align: middle;
+    padding-top: 5px;
+    border-radius: 8px;
+}
+
+#topLeft, #topRight, #bottomLeft, #bottomRight {
+    width: 100%;
+    font-size: 0;
+    cursor: pointer;
+}
+
+#topLeftTarget, #topRightTarget, #bottomLeftTarget, #bottomRightTarget { font-size: 0.9em; }
+
+.topLeftBg { background: #ccc; }
+
+.topRightBg { background: #bbb; }
+
+.bottomLeftBg { background: #aaa; }
+
+.bottomRightBg { background: #999; }
+
+.clickable { cursor: pointer; }
+
+.disabledBlack, .disabledWhite { cursor: not-allowed; }
+
+.black, .white, .disabledBlack, .disabledWhite, .blackDisplay, .whiteDisplay, .disabledBlackDisplay, .disabledWhiteDisplay {
+    /*http://stackoverflow.com/questions/16312598/centering-contents-of-topleft-topright-bottomleft-and-bottomright-ids*/
+    display: inline-block;
+    padding: 2.5%;
+}
+
+.transparent { color: transparent; }
+
+.black, .white, .disabledBlack, .disabledWhite {
+    font-size: 1.2em;
+    padding: 2%;
+}
+
+.disabledBlack, .disabledBlackDisplay {
+    background: radial-gradient(circle, #646464 0, #b2b2b2 100%);
+    background-color: #646464;
+}
+
+.disabledWhite, .disabledWhiteDisplay {
+    background: radial-gradient(circle, lightgray 0, gray 100%);
+    background-color: lightgray;
+}
+
+.black, .blackDisplay { background-color: #000; }
+
+.white, .whiteDisplay { background-color: #fff; }
+
+.whiteText { color: white; }
+
+/*this class has to be below .black and .white classes*/
+
+.highlight { background-color: lightgreen; }
+
+#displayHelp { width: 90%; }
+
+/*end levels display rules*/
+
+/*game level rules*/
+
+#board {
+    width: 100%;
+    text-align: center;
+}
+
+.target {
+    width: 20%;
+    background-color: #bbb;
+    border-radius: 8px;
+    font-size: 0.8em;
+    min-width: 100px;
+}
+
+#gameStatus {
+    margin-top: 2px;
+    background-color: #bbb;
+    border-radius: 8px;
+    font-size: 1em;
+    min-width: 200px;
+}
+
+#successMessage, #failureMessage {
+    margin-left: 3px;
+}
+
+/*end game level rules*/
+
+@media screen and (max-width: 768px) {
+    li a { font-size: 0.8em; }
+
+    .black, .white, .disabledBlack, .disabledWhite { font-size: 1.1em; }
+
+    #displayHelp { font-size: 90%; }
+}
+
+@media screen and (max-width: 550px) {
+    li a { font-size: 0.7em; }
+
+    .black, .white, .disabledBlack, .disabledWhite { font-size: 1em; }
+
+    .css-table { width: 100%; }
+
+    .css-table .col {
+        display: block;
+        width: 100%;
+    }
+
+    #displayHelp { font-size: 85%; }
+}
+
+@media screen and (max-width: 320px) {
+    li a { font-size: 0.7em; }
+
+    .black, .white, .disabledBlack, .disabledWhite { font-size: 0.7em; }
+
+    .css-table { width: 100%; }
+
+    .css-table .col {
+        display: block;
+        width: 100%;
+    }
+
+    #displayHelp { font-size: 80%; }
+}

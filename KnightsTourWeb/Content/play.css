@@ -1,0 +1,14 @@
+.page-background {
+  background-color: #878787;
+}
+#wrapper {
+  margin-right: auto;
+  margin-left: auto;
+  width: 96%;
+  /* Holding outermost DIV */
+
+  max-width: 960px;
+}
+.highlight {
+  background-color: aqua;
+}
